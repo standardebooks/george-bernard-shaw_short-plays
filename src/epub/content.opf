@@ -113,7 +113,7 @@
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
-		<meta property="schema:wordCount">166772</meta>
+		<meta property="schema:wordCount">166767</meta>
 		<meta property="schema:educationalLevel">74.9</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
