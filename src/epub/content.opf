@@ -211,8 +211,9 @@
 		<dc:contributor id="transcriber-n">Wugo</dc:contributor>
 		<meta property="file-as" refines="#transcriber-n">Wugo</meta>
 		<meta property="role" refines="#transcriber-n" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-6">Don Lainson</dc:contributor>
-		<meta property="file-as" refines="#transcriber-6">Lainson, Don</meta>
+		<dc:contributor id="transcriber-6">Donald Lainson</dc:contributor>
+		<meta property="file-as" refines="#transcriber-6">Lainson, Donald</meta>
+		<meta property="schema:alternateName" refines="#transcriber-6">Don Lainson</meta>
 		<meta property="role" refines="#transcriber-6" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-7">Ron Burkey</dc:contributor>
 		<meta property="file-as" refines="#transcriber-7">Burkey, Ron</meta>
